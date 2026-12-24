@@ -3,21 +3,21 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
 <title>Hydraulic Press Boss: Tycoon</title>
 <meta name="description" content="Hold the button, bring down the giant press and let go in the gold. Crush cans, engines, cars and a starship, build your factory and win the Crush League.">
-<meta name="app-version" content="0.1.4 web 2026-12-24T17:52+07:00"><meta name="color-scheme" content="only light"><meta name="theme-color" content="#2b3547"><meta name="robots" content="noindex">
+<meta name="app-version" content="0.2.0 web 2026-12-24T18:17+07:00"><meta name="color-scheme" content="only light"><meta name="theme-color" content="#2b3547"><meta name="robots" content="noindex">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Press Boss"><meta name="apple-mobile-web-app-status-bar-style" content="default">
 <script>if ("standalone" in navigator) document.documentElement.classList.add("ios");</script>
 <style>html,body{background:#2b3547}#edge{display:none}.ios #edge{z-index:2147483647;pointer-events:none;background-color:#2b3547;-webkit-background-clip:text;background-clip:text;height:12px;display:block;position:fixed;top:0;left:0;right:0}</style>
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
-<link rel="preload" as="image" href="nen/home.webp">  <script type="module" crossorigin src="./assets/index-C7kGSNb8.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DTqm-2OE.css">
+<link rel="preload" as="image" href="nen/home.webp">  <script type="module" crossorigin src="./assets/index-CecbQKUw.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DPAxpJEY.css">
 </head>
 <body>
 <div id="edge" aria-hidden="true"></div>
 <div id="game" aria-hidden="true">
   <header id="top"><div class="pill" id="pCash"><img src="ui/coin.webp" alt=""><b id="cash">0</b><small id="rate"></small></div><div class="pill" id="pGem"><img src="ui/gem.webp" alt=""><b id="gems">0</b></div><span class="gap"></span><button class="sq" data-do="settings" aria-label="Settings"><img src="ui/gear.webp" alt=""></button></header>
   <div id="prog"><img class="thumb" alt=""><div class="track"><i></i><b></b></div><button id="bBoss" data-do="fight"><img alt=""><span></span></button></div>
-  <div id="duel" hidden><img class="face" alt=""><div><h3></h3><div class="track"><i></i><b></b></div><div id="plates"></div></div><div id="clock"></div></div>
-  <div id="stage"><canvas></canvas><div class="col" id="left"></div><div class="col" id="right"><svg id="dial" viewBox="0 0 100 100" aria-hidden="true"></svg><button class="rnd" data-do="super"></button><button class="rnd" data-do="crate"></button><button class="rnd" data-do="gift"></button></div><div id="bar"><u></u><s></s><em></em></div><div id="pops"></div><div id="strip"></div><div id="ready" class="out" hidden></div></div>
+  <div id="duel" hidden><img class="face" alt=""><div><h3></h3><div class="track"><i class="lag"></i><i></i><b></b></div><div id="plates"></div></div><div id="clock"></div></div>
+  <div id="stage"><canvas></canvas><div class="col" id="left"></div><div class="col" id="right"><svg id="dial" viewBox="0 0 100 100" aria-hidden="true"></svg><button class="rnd" data-do="super"></button><button class="rnd" data-do="crate"></button><button class="rnd" data-do="gift"></button></div><div id="bar"><u></u><s></s><em></em></div><div id="pops"></div><div id="strip"></div><div id="ready" class="out" hidden></div><div id="shut" aria-hidden="true"></div></div>
   <div id="cards"></div>
   <button id="bPress"><span class="big"></span></button>
   <nav id="tabs"></nav>

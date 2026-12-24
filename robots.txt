@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thanhpikachu-design.github.io/hydraulic-press-boss-privacy/sitemap.xml
